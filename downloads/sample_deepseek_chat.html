@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>DeepSeek Chat</title>
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-content">
+            <div class="user-message">
+                <p>你好，什么是机器学习？</p>
+            </div>
+            <div class="assistant-message">
+                <p>机器学习是人工智能的一个分支，它使计算机系统能够从数据中学习并改进其性能，而无需进行明确编程。</p>
+                <p>机器学习算法使用统计技术使计算机能够从数据中学习模式，然后利用这些模式做出预测或决策。</p>
+            </div>
+            <div class="user-message">
+                <p>机器学习主要有哪些类型？</p>
+            </div>
+            <div class="assistant-message">
+                <p>机器学习主要分为三大类型：</p>
+                <ol>
+                    <li><strong>监督学习：</strong>使用标记数据进行训练，如分类和回归问题</li>
+                    <li><strong>无监督学习：</strong>从未标记数据中发现模式，如聚类</li>
+                    <li><strong>强化学习：</strong>通过与环境交互获得奖励来学习</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        window.__INITIAL_STATE__ = {
+            conversations: [{
+                messages: [
+                    {"role": "user", "content": "你好，什么是机器学习？"},
+                    {"role": "assistant", "content": "机器学习是人工智能的一个分支..."}
+                ]
+            }]
+        };
+    </script>
+</body>
+</html>
